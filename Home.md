@@ -83,8 +83,10 @@ sys.stdout.write("Hello\n")
 ----
 ```
 [t2cctf](https://totti-t2cctf.github.io)
+[画像](https://raw.githubusercontent.com/totti-t2cctf/other_t2cctf/master/imgs/top.png)
 ```
 [t2cctf](https://totti-t2cctf.github.io)
+[画像](https://raw.githubusercontent.com/totti-t2cctf/other_t2cctf/master/imgs/top.png)
 
 画像貼り付け
 ----
@@ -92,11 +94,4 @@ sys.stdout.write("Hello\n")
 ![challenges](https://raw.githubusercontent.com/totti-t2cctf/other_t2cctf/master/imgs/challenges.png) 
 ```
 ![challenges](https://raw.githubusercontent.com/totti-t2cctf/other_t2cctf/master/imgs/challenges.png) 
-
-新しいタブで画像を開く
-----
-```
-<a href="https://raw.githubusercontent.com/totti-t2cctf/other_t2cctf/master/imgs/top.png" target="_blank">Top ページ</a>  
-```
-<a href="https://raw.githubusercontent.com/totti-t2cctf/other_t2cctf/master/imgs/top.png" target="_blank">Top ページ</a>  
 
