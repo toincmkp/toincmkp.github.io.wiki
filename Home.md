@@ -95,3 +95,28 @@ sys.stdout.write("Hello\n")
 ```
 ![challenges](https://raw.githubusercontent.com/totti-t2cctf/other_t2cctf/master/imgs/challenges.png) 
 
+引用
+----
+```
+> testtesttest
+```
+> testtesttest
+
+文字の修飾系
+----
+- 太字
+```
+**test**
+```
+**test**
+- 斜体
+```
+_test_
+```
+_test_
+- 取り消し線
+```
+~~test~~
+```
+~~test~~
+
